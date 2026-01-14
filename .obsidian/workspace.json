@@ -29,10 +29,10 @@
             "state": {
               "type": "image",
               "state": {
-                "file": "content/post/routeros-vlan/ethernet-backhaul.png"
+                "file": "content/post/routeros-vlan/bridge-ports.png"
               },
               "icon": "lucide-image",
-              "title": "ethernet-backhaul"
+              "title": "bridge-ports"
             }
           }
         ]
@@ -196,18 +196,17 @@
   },
   "active": "a476491204ee2906",
   "lastOpenFiles": [
+    "content/post/routeros-vlan/bridge-ports.png",
+    "content/post/routeros-vlan/bridge-vlan.png",
+    "content/post/routeros-vlan/index.md",
+    "public/post/routeros-vlan/Pasted image 20260114224001.png",
     "public/post/routeros-vlan/ethernet-backhaul.png",
     "content/post/routeros-vlan/ethernet-backhaul.png",
     "public/post/routeros-vlan/Pasted image 20260114212910.png",
-    "content/post/routeros-vlan/index.md",
     "public/post/routeros-vlan/dhcp-leases.png",
     "content/post/routeros-vlan/dhcp-leases.png",
     "public/post/routeros-vlan/Pasted image 20260114212810.png",
     "public/post/routeros-vlan/vlan-10.png",
-    "content/post/routeros-vlan/vlan-10.png",
-    "public/post/routeros-vlan/switch-connection.png",
-    "content/post/routeros-vlan/switch-connection.png",
-    "public/post/routeros-vlan/Pasted image 20260114205028.png",
     "public/tags/routeros/index.xml",
     "public/tags/routeros/page/1/index.html",
     "public/tags/routeros/page/1",
