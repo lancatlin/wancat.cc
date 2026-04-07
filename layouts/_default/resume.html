@@ -79,7 +79,7 @@
         <div class="mt-2">
           {{ range .Params.resume.honors }}
           <div class="mx-4">
-            <h2 class="text-lg font-semibold">
+            <h2 class="font-semibold">
               <a class="text-link" href="{{ .url }}">{{ .title }}</a>
             </h2>
             <div class="mt-2 prose prose-sm">
@@ -160,8 +160,8 @@
       <hr class="mt-4" />
 
       <section class="mt-4">
-        <h1 class="text-2xl font-bold text-center">{{ i18n "special_experience" }}</h1>
-        {{ range .Params.resume.special_experiences }}
+        <h1 class="text-2xl font-bold text-center">{{ i18n "extracurricular" }}</h1>
+        {{ range .Params.resume.extracurricular }}
         <div class="mt-2 mb-4">
           <h2 class="text-xl font-semibold">
             <a class="text-link" href="{{ .url }}">{{ .title }}</a>
@@ -204,4 +204,4 @@
       </section>
     </main>
   </body>
-</html> 
+</html>

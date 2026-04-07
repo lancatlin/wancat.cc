@@ -1,0 +1,47 @@
+{{- define "main" }}
+{{- if .Title }}
+<header class="page-header">
+  {{- partial "breadcrumbs.html" . }}
+  <h1>{{ .Title }}</h1>
+  {{- if .Description }}
+  <div class="post-description">{{ .Description }}</div>
+  {{- end }}
+</header>
+{{- end }}
+
+<div class="project-grid">
+  {{- range (where .Site.RegularPages "Section" "projects") }}
+  <article class="project-card">
+    {{- if .Params.cover.image }}
+    {{- $cover := (.Page.Resources.ByType "image").GetMatch (printf "*%s*" .Params.cover.image) }}
+    <div class="project-card-cover">
+      {{- if $cover }}
+      <img src="{{ $cover.RelPermalink }}" alt="{{ .Title }}" />
+      {{- else }}
+      <img src="{{ (path.Join .RelPermalink .Params.cover.image) | relURL }}" alt="{{ .Title }}" />
+      {{- end }}
+    </div>
+    {{- end }}
+    <div class="project-card-body">
+      <div class="project-card-header">
+        <h2 class="project-card-title">{{ .Title }}</h2>
+        {{- if .Params.year }}
+        <span class="project-card-year">{{ .Params.year }}</span>
+        {{- end }}
+      </div>
+      {{- if .Params.technologies }}
+      <div class="project-card-techs">
+        {{- range .Params.technologies }}
+        <span class="project-tech-badge">{{ . }}</span>
+        {{- end }}
+      </div>
+      {{- end }}
+      {{- if .Summary }}
+      <p class="project-card-desc">{{ .Summary | plainify | htmlUnescape }}{{- if .Truncated }}...{{- end }}</p>
+      {{- end }}
+    </div>
+    <a class="project-card-link" aria-label="link to {{ .Title | plainify }}" href="{{ .RelPermalink }}"></a>
+  </article>
+  {{- end }}
+</div>
+{{- end }}

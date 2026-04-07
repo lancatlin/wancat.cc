@@ -8,6 +8,8 @@ showToc = true
 summary = ""
 cover.image = "synchan.jpg"
 weight = 5
+year = "2024 – 2025"
+technologies = ["TypeScript", "React", "tRPC", "WebSocket"]
 +++
 
 ## Synchan

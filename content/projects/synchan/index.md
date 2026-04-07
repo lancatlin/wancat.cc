@@ -7,6 +7,8 @@ draft = true
 showToc = true 
 summary = ""
 cover.image = "synchan.jpg"
+year = "2024 – 2025"
+technologies = ["TypeScript", "React", "tRPC", "WebSocket"]
 +++
 
 2024 - 2025

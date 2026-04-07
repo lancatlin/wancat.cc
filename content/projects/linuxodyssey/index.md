@@ -8,6 +8,8 @@ showToc = true
 summary = ""
 weight = 1
 cover.image = "linuxodyssey.png"
+year = "2023 – 2024"
+technologies = ["TypeScript", "Vue", "Express", "WebSocket", "Docker"]
 +++
 
 ## [Linux Odyssey](https://linuxodyssey.xyz) 

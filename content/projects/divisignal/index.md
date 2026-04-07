@@ -7,6 +7,8 @@ draft = true
 showToc = true 
 summary = ""
 cover.image = "divisignal.png"
+year = "2025"
+technologies = ["TypeScript", "React", "Redux", "Cloudflare Worker"]
 +++
 
 ## [DiviSignal 股票紅綠燈](https://divi-signal.pages.dev/)
