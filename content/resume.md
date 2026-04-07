@@ -101,7 +101,7 @@ resume:
         - "賦予每個人設置自己伺服器的能力。"
         - "在第一個月內達到超過 4,000 訂閱。"
 
-  special_experiences:
+  extracurricular:
     - title: "Liker.Social"
       url: "https://liker.social"
       role: "創辦人及執行董事"

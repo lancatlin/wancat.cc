@@ -12,6 +12,7 @@ resume:
   education:
     - school: "Monash University"
       department: "Bachelor of Computer Science"
+      department_url: "https://www.monash.edu/study/courses/find-a-course/computer-science-c2001"
       school_url: "https://monash.edu"
       period: "2025 - 2027 (expected)"
     - school: "National Taipei University of Technology"
@@ -102,7 +103,13 @@ resume:
         - "Empowers everyone with the ability to set up their own server."
         - "Achieved over 4,000 subscriptions within the first month."
 
-  special_experiences:
+  extracurricular:
+    - title: "Team Lead @ Biological Observation Monash"
+      url: "https://biomonash.github.io"
+      role: "Team Lead"
+      period: "Mar. 2026 - Now"
+      description: ""
+    - title: "LikeCoin Tech subdao"
     - title: "Liker.Social"
       url: "https://liker.social"
       role: "Founder & Executive Director"

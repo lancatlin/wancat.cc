@@ -1,5 +1,5 @@
 +++
-title = "Synchan"
+title = "Synchan: 多頻道影音跨裝置同步播放系統"
 date = 2026-04-07T17:26:00+10:00
 categories = ["project"]
 tags = ["project"]
