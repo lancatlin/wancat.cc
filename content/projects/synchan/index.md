@@ -8,7 +8,8 @@ showToc = true
 summary = ""
 cover.image = "synchan.jpg"
 year = "2024 – 2025"
-technologies = ["TypeScript", "React", "tRPC", "WebSocket"]
+technologies = ["TypeScript", "Electron", "React", "tRPC", "WebSocket", "VLC"]
+weight = 2
 +++
 
 2024 - 2025

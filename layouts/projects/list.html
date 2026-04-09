@@ -13,12 +13,12 @@
   {{- range (where .Site.RegularPages "Section" "projects") }}
   <article class="project-card">
     {{- if .Params.cover.image }}
-    {{- $cover := (.Page.Resources.ByType "image").GetMatch (printf "*%s*" .Params.cover.image) }}
+    {{- $cover := .Page.Resources.Get .Params.cover.image }}
     <div class="project-card-cover">
       {{- if $cover }}
-      <img src="{{ $cover.RelPermalink }}" alt="{{ .Title }}" />
+      <img src="{{ $cover.Permalink }}" alt="{{ .Title }}" />
       {{- else }}
-      <img src="{{ (path.Join .RelPermalink .Params.cover.image) | relURL }}" alt="{{ .Title }}" />
+      <img src="{{ .Params.cover.image }}" alt="{{ .Title }}" />
       {{- end }}
     </div>
     {{- end }}

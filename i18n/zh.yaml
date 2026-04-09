@@ -6,7 +6,7 @@
 
 - id: read_time
   translation:
-    one : "1 分鐘"
+    one: "1 分鐘"
     other: "{{ .Count }} 分鐘"
 
 - id: toc
@@ -54,5 +54,5 @@
 - id: publications
   translation: "論文"
 
-- id: special_experience
+- id: extracurricular
   translation: "特殊經歷"

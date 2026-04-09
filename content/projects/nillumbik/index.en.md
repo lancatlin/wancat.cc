@@ -7,5 +7,5 @@ draft = true
 showToc = true 
 summary = ""
 year = "2025"
-technologies = []
+technologies = ["Go", "TypeScript", "React", "sqlc", "Leaflet"]
 +++

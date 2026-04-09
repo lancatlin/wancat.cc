@@ -7,4 +7,7 @@ draft = true
 showToc = true 
 summary = ""
 cover.image = ""
+weight = 0
+year = ""
+technologies = []
 +++
