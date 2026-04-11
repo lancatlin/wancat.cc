@@ -5,16 +5,12 @@ categories = []
 tags = []
 draft = false
 showToc = true 
-summary = ""
+description = "Interactive online Linux command teaching website with gamification experience"
 cover.image = "linuxodyssey.png"
 weight = 1
-year = "2023 – 2026"
+year = "2023 – 2024"
 technologies = ["TypeScript", "Go", "Vue", "Express", "WebSocket", "Docker"]
 +++
-
-## [Linux Odyssey](https://linuxodyssey.xyz) 
-
-2023 - 2024
 
 ![Linux Odyssey screenshot](linuxodyssey.png)
 

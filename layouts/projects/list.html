@@ -36,8 +36,8 @@
         {{- end }}
       </div>
       {{- end }}
-      {{- if .Summary }}
-      <p class="project-card-desc">{{ .Summary | plainify | htmlUnescape }}{{- if .Truncated }}...{{- end }}</p>
+      {{- if .Description }}
+      <p class="project-card-desc">{{ .Description }}</p>
       {{- end }}
     </div>
     <a class="project-card-link" aria-label="link to {{ .Title | plainify }}" href="{{ .RelPermalink }}"></a>

@@ -2,7 +2,7 @@ baseURL: "https://wancat.cc"
 title: WANcatServer
 pagination:
   paperSize: 8
-summaryLength: 100
+summaryLength: 150
 hasCJKLanguage: true
 theme: PaperMod
 relativeURLs: true

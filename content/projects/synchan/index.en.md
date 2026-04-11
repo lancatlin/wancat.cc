@@ -5,7 +5,7 @@ categories = []
 tags = []
 draft = false
 showToc = true 
-summary = ""
+description = "Cross-device multichannel video sync engine with automatic latency measurement and playhead alignment"
 cover.image = "synchan.jpg"
 weight = 2
 year = "2024 – 2025"
@@ -16,10 +16,12 @@ technologies = ["TypeScript", "Electron", "React", "tRPC", "WebSocket", "Redux"]
 
 2024 - 2025
 
-![](./synchan.jpg)
-[Image: Lin Pei-Yao. Triangular Relationship / Three-Channel Loop Video / 03'39" / 2021](https://peiyao.run/2024-the-dual-double-channel/)
-
 Multichannel video synchronization tool that works across devices and platforms, with mobile support.
+
+{{< youtube "gh-UvZkEhOs" >}}
+
+[Video: Lin Pei-Yao. Triangular Relationship / Three-Channel Loop Video / 03'39" / 2021](https://peiyao.run/2024-the-dual-double-channel/)
+
 
 ## Background
 
@@ -50,30 +52,73 @@ The system consists of two parts: Server and Client
   * Dynamically syncing current playhead to the remote
   * Provide Admin interface when open inside Electron
 
+## Easy-to-Use Interface
+
+![Admin Interface of Synchan](synchan-admin.webp)
+*Admin Interface of Synchan*
+
+In an art exhibition environment, the exhibition managers usually are not from tech background.
+It is required to provide an easy-to-use interface to start the whole system.
+Also, the installations usually don't have mouse and keyboard connected once the set-up is completed.
+Thus, the unattended start-up is important to minimise the effort for the exhibition managers.
+
+There are many limitations for a Web-based application to achieve this.
+Modern browsers require user interaction to play the sound, auto full-screen is also blocked.
+
+Therefore, I wrapped the backend and the admin interface as an Electron application.
+The server is spawned once the application starts, requiring no terminal or background service configuration.
+Furthermore, Electron can be configured to allow autoplay and open-to-fullscreen.
+The application also memorises last played video, and automatically play it on the start.
+
+As a result, exhibition managers can just turn on the computer, and the whole installation is up and running.
+
 ## Real-Time Sync Engine
 
-* Monitor the latency from server to each clients
-* Use the latency to calculate the real playhead
-* Use small speed up / slow down (1.05x - 0.95x) to match the playhead
-* Can minimise the latency of multidevices to under 5ms (indistinguishable by human ear)
+Latency between devices is the biggest problem for cross-device synchronisation, especially when both have audio tracks, the difference becomes trivial.
+
+The latency mainly comes from the network latency between server and clients, while different clients have different latency.
+In the time code synchronisation protocol, I implemented a **round-trip latency measurement**.
+Every time the server sends a new time code, it starts a stopwatch, and wait for client's ping back.
+Then server uses a **moving-window algorithm** to calculate the median of recent transmissions, so the spikes in networking can be eliminated.
+Finally server includes the calculated latency in the next time code packet sent to the client.
+
+Once the client receives the time code with latency, it can calculate the real time code.
+But the next problem arises:
+
+The video seek operation in the browser takes long time (>0.5s) on low-end devices like Raspberry Pi.
+So it is not possible to do precise control using seek, and it also breaks the continuity of the video playback.
+
+Therefore, I use micro speed adjustment to align the target playhead,
+by a linear speed control between 1.05x to 0.95x.
+The number chosen is a balance between adjustment balance and user experience.
+It is unnoticeable by the users, and it doesn't breaks the video playing or lag the browser.
+
+After the fix, latency can be minimised to under 5ms, which is indistinguishable by human ear.
 
 ## Performance Optimisation via Preloading
 
-* Preload and cache the file in client side (IndexedDB)
-* Ensure stability during playback
+The networking may not be stable in an exhibition environment.
+While playing on low-end devices like Raspberry Pi,
+mid-playback buffering often causes little lags.
+Besides, exhibition installations usually play the same videos, 
+and the set-up time is before the exhibition starts, which can be ignored.
+
+Therefore, instead of streaming, it has many benefits to preload the whole video before playing.
+
+I implemented a cache layer in the video player, which downloads the whole file and saves into IndexedDB.
+This method works in every modern browser out-of-box.
+
+By using preloading, it solves the mid-playback buffering issue and significantly improves the stability.
 
 ## Cross-Platform Clients
 
-* Clients: Support every platform with a browser, both desktops and mobile
-  * Supported headless VLC client designed for Raspberry Pi
-* Servers: Linux, MacOS, and Windows are supported
-  * Headless version also available
+Synchan itself ships a Web-based client, which can run on every platform with a modern browser,
+including both desktop and mobile devices.
+Its server-client structure also allows it to be used by different clients.
 
-## Easy-to-Use Interface
-
-* Easy-to-use desktop interface to manage the video
-* Autostart and play: Designed for unattended exhibition starting
-* Independent to Internet: 100% works under local network
+On low-end devices like Raspberry Pi, running a Chromium instance to play video may be too heavy.
+Thus, I developed a headless client **VLChan** using VLC Python SDK.
+It connects to a Synchan Server and plays local files with synchronised playhead, allows best performance on a Raspberry Pi.
 
 ## Show Cases
 
