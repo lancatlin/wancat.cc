@@ -1,5 +1,5 @@
 ---
-title: "Résumé"
+title: "Resume"
 layout: "resume"
 aliases:
   - /en/cv
@@ -8,7 +8,8 @@ resume:
   name: "Justin Hung-Shin Lin"
   email: "justin.linhs@pm.me"
   github: "https://github.com/lancatlin"
-  website: "https://wancat.cc"
+  website: "https://wancat.cc/en"
+  linkedin: "https://www.linkedin.com/in/justin-lin-25829a2b5/"
 
   education:
     - school: "Monash University"
@@ -84,7 +85,7 @@ resume:
         - Implemented a Zsh hook and a Go CLI program capture pipeline to stream command and file-change events from containers to the backend for real-time quest validation
         - Modelled quest logic as a YAML-defined stage dependency graph (via Zod), enabling declarative authoring of multi-stage challenges with per-command error handling
         - "Designed a fog-of-war file system visualiser in the frontend: files are revealed progressively as users run commands (ls, touch, mv, etc.), with one-depth lookahead shown as unknown nodes, mirroring exploration mechanics from game design"
-        - Deployed to 1,200+ registered users; validated in a one-time event with 180 junior high students, 60% of whom completed terminal tasks without assistance
+        - Deployed to 1,200+ registered users; validated in a one-time event with 180 junior high students, **60% of whom completed terminal tasks without assistance**
         
     - name: "Synchan"
       url: "/en/projects/synchan"
@@ -92,7 +93,7 @@ resume:
       tech: "TypeScript / Electron / React / WebSocket / Python / RxPy / Vosk"
       description: Built a client-server video synchronisation system in TypeScript/React/Electron, deployed across heterogeneous devices (Raspberry Pi, Mac, Android) in live art exhibitions
       achievements:
-        - Designed a round-trip latency measurement protocol with moving-window median filtering, achieving sub-5ms synchronisation across multiple concurrent clients
+        - Designed a round-trip latency measurement protocol with moving-window median filtering, **achieving sub-5ms synchronisation** across multiple concurrent clients
         - Replaced seek-based correction with micro speed adjustment (0.95×–1.05×), solving browser seek latency (>0.5s) on Raspberry Pi without disrupting playback continuity
         - Packaged server and client as an Electron application to bypass browser autoplay restrictions and enable unattended startup, reducing exhibition setup to a single power-on
         - Extended the system with a speech-recognition-driven automation layer (Python/RxPy/Vosk) for real-time keyword detection and reactive light and video control, deployed on a Raspberry Pi. [Details](/en/projects/actionwire)

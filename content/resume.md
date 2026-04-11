@@ -8,6 +8,7 @@ resume:
   email: "justin.linhs@pm.me"
   github: "https://github.com/lancatlin"
   website: "https://wancat.cc"
+  linkedin: "https://www.linkedin.com/in/justin-lin-25829a2b5/"
 
   education:
     - school: "Monash University"
