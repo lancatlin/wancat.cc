@@ -4,38 +4,102 @@
     "type": "split",
     "children": [
       {
-        "id": "9b5b71d6dc941930",
-        "type": "tabs",
+        "id": "234261d41c8dbad0",
+        "type": "split",
         "children": [
           {
-            "id": "a476491204ee2906",
-            "type": "leaf",
-            "pinned": true,
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "content/post/routeros-vlan/index.md",
-                "mode": "source",
-                "source": false
+            "id": "9b5b71d6dc941930",
+            "type": "tabs",
+            "children": [
+              {
+                "id": "21c91d35aa5b9887",
+                "type": "leaf",
+                "state": {
+                  "type": "markdown",
+                  "state": {
+                    "file": "content/post/fictionpassion/index.md",
+                    "mode": "source",
+                    "source": false
+                  },
+                  "icon": "lucide-file",
+                  "title": "index"
+                }
               },
-              "pinned": true,
-              "icon": "lucide-file",
-              "title": "index"
-            }
+              {
+                "id": "6738b065e1d84ef1",
+                "type": "leaf",
+                "state": {
+                  "type": "release-notes",
+                  "state": {
+                    "currentVersion": "1.12.4"
+                  },
+                  "icon": "lucide-book-up",
+                  "title": "Release Notes 1.12.4"
+                }
+              }
+            ]
           },
           {
-            "id": "089623c299340851",
-            "type": "leaf",
-            "state": {
-              "type": "image",
-              "state": {
-                "file": "content/post/routeros-vlan/bridge-ports.png"
+            "id": "b3910724d9197531",
+            "type": "tabs",
+            "children": [
+              {
+                "id": "85d332d5b837eeed",
+                "type": "leaf",
+                "pinned": true,
+                "state": {
+                  "type": "terminal:terminal",
+                  "state": {
+                    "terminal:terminal": {
+                      "cwd": "/home/wancat/src/wancat.cc",
+                      "focus": false,
+                      "profile": {
+                        "args": [],
+                        "executable": "/bin/sh",
+                        "followTheme": true,
+                        "name": "",
+                        "platforms": {
+                          "linux": true
+                        },
+                        "pythonExecutable": "python3",
+                        "restoreHistory": false,
+                        "rightClickAction": "copyPaste",
+                        "successExitCodes": [
+                          "0",
+                          "SIGINT",
+                          "SIGTERM"
+                        ],
+                        "terminalOptions": {
+                          "documentOverride": null
+                        },
+                        "type": "integrated",
+                        "useWin32Conhost": true
+                      },
+                      "serial": null
+                    }
+                  },
+                  "pinned": true,
+                  "icon": "terminal",
+                  "title": "Terminal: sh"
+                }
               },
-              "icon": "lucide-image",
-              "title": "bridge-ports"
-            }
+              {
+                "id": "afc4161d2678e17a",
+                "type": "leaf",
+                "state": {
+                  "type": "release-notes",
+                  "state": {
+                    "currentVersion": "1.12.7"
+                  },
+                  "icon": "lucide-book-up",
+                  "title": "Release Notes 1.12.7"
+                }
+              }
+            ],
+            "currentTab": 1
           }
-        ]
+        ],
+        "direction": "horizontal"
       }
     ],
     "direction": "vertical"
@@ -98,7 +162,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "content/services/index.md",
+                "file": "content/post/fictionpassion/index.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -117,7 +181,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "content/services/index.md",
+                "file": "content/post/fictionpassion/index.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
@@ -191,14 +255,31 @@
       "switcher:Open quick switcher": false,
       "templates:Insert template": false,
       "command-palette:Open command palette": false,
-      "obsidian-git:Open Git source control": false
+      "obsidian-git:Open Git source control": false,
+      "terminal:Open terminal": false
     }
   },
-  "active": "a476491204ee2906",
+  "active": "afc4161d2678e17a",
   "lastOpenFiles": [
+    "content/post/fictionpassion/index.md",
+    "public/tags/firewheel/index.xml",
+    "public/tags/melbourne/index.xml",
+    "public/tags/docker/index.xml",
+    "public/tags/historytimeline/index.xml",
+    "public/tags/attck/index.xml",
+    "public/tags/2018科展回顧/index.xml",
+    "public/categories/blog/index.xml",
+    "public/categories/australia/index.xml",
+    "public/tags/音樂/page/1/index.html",
+    "public/tags/音樂/page/1",
+    "post/learning-age.md",
+    "content/post/fictionpassion/().md",
+    "content/post/learning-age/index.md",
+    "content/post/bullet-journal/index.en.md",
+    "en/post/local-first.md",
+    "content/post/routeros-vlan/index.md",
     "content/post/routeros-vlan/bridge-ports.png",
     "content/post/routeros-vlan/bridge-vlan.png",
-    "content/post/routeros-vlan/index.md",
     "public/post/routeros-vlan/Pasted image 20260114224001.png",
     "public/post/routeros-vlan/ethernet-backhaul.png",
     "content/post/routeros-vlan/ethernet-backhaul.png",
@@ -207,16 +288,6 @@
     "content/post/routeros-vlan/dhcp-leases.png",
     "public/post/routeros-vlan/Pasted image 20260114212810.png",
     "public/post/routeros-vlan/vlan-10.png",
-    "public/tags/routeros/index.xml",
-    "public/tags/routeros/page/1/index.html",
-    "public/tags/routeros/page/1",
-    "public/tags/routeros/page",
-    "public/tags/routeros/index.html",
-    "public/tags/routeros",
-    "public/tags/networking/index.xml",
-    "public/tags/networking/page/1/index.html",
-    "public/tags/networking/page/1",
-    "public/tags/networking/page",
     "content/now.md",
     "content/books.md",
     "books.md",
