@@ -3,6 +3,7 @@ title: "Résumé"
 layout: "resume"
 aliases:
   - /en/cv
+summary: Software engineer with full-stack experience and a focus on backend architecture, with production work across server-side container orchestration, latency-sensitive synchronisation protocols, and blockchain data pipelines.
 resume:
   name: "Justin Hung-Shin Lin"
   email: "justin.linhs@pm.me"
@@ -21,15 +22,15 @@ resume:
       department_url: "https://iae.ntut.edu.tw/index.php?Lang=en"
       period: "2019 - 2024"
 
-  # honors:
-  #   - title: "International ICT Innovative Services Awards 2023"
-  #     url: "https://innoserve.tca.org.tw/"
-  #     content: |
-  #       **2nd Place** in the competition with the project [Linux Odyssey](https://linuxodyssey.xyz)
-  #   - title: "g0v sch001 4th Project Incubation Competition 2023"
-  #     url: "https://sch001.g0v.tw/dash/brd/sch001-2023/list"
-  #     content: |
-  #       **Top prize** in the competition with the project [Linux Odyssey](https://linuxodyssey.xyz)
+  honors:
+    - title: "International ICT Innovative Services Awards 2023"
+      url: "https://innoserve.tca.org.tw/"
+      content: |
+        **2nd Place** in the competition with the project [Linux Odyssey](https://linuxodyssey.xyz)
+    - title: "g0v sch001 4th Project Incubation Competition 2023"
+      url: "https://sch001.g0v.tw/dash/brd/sch001-2023/list"
+      content: |
+        **Top prize** in the competition with the project [Linux Odyssey](https://linuxodyssey.xyz)
   #   - title: "Creative Competition in Mechatronics, Artificial Intelligence & Electric Vehicle for Higher Education Institutes 2021"
   #     url: "https://www.chengde.org.tw/"
   #     content: |
@@ -39,20 +40,20 @@ resume:
     - company: "2577 Full Lucky"
       company_url: "https://2577.com.tw"
       position: "Backend Developer"
-      type: "freelance"
+      type: "Freelance"
       location: "Taipei (Remote)"
       period: "May 2024 - Oct. 2024"
       tech: "TypeScript, VueJS, Koa, Zod, Prisma, Swagger, PostgreSQL, GitHub Action, Google Cloud"
       content: |
-        - Developed a web-based staffing system for scheduling, attendance, and leave management. ([2577.com.tw](https://2577.com.tw))
-        - Enabled real-time employee attendance reporting for supervisor visibility.
-        - Implemented customizable work schedules, leave quotas, and annual leave calculation methods.
-        - Built RESTful APIs using TypeScript, Koa, Prisma, Zod, and Swagger for documentation.
-        - Ensured reliability through Jest testing and deployed to Google App Engine with CI/CD.
+        - Designed a polymorphic work schedule system supporting three attendance policies (fixed, flexible, time-slot) with shift work variants, using a shared interface to unify reporting logic across distinct implementations
+        - Implemented middleware-based role-based access control across five roles (admin, manager, client manager, staff, resigned), centralising permission logic across all endpoints
+        - Built leave and overtime request workflows with statutory annual leave calculation derived from Taiwanese labour law
+        - Deployed to Google App Engine with Jest test coverage and CI/CD via GitHub Actions
     - company: "LikeCoin"
       company_url: "https://dao.like.co"
       position: "Fullstack Developer"
       location: "Global (Remote)"
+      type: "Full-time"
       period: "Mar. 2022 - Aug. 2022"
       tech: "Go, PostgreSQL, VueJS, NuxtJS, Discord Bot"
       content: |
@@ -64,35 +65,38 @@ resume:
     - company: "IBM"
       company_url: "https://ibm.com"
       position: "Backend Developer Intern"
+      type: Part-time
       location: "Taipei, Taiwan"
       period: "Nov. 2021 - Feb. 2022"
       tech: "Jenkins, Linux Operation"
       content: |
-        - A deep-learning-based, untranslated hard-coded string detection tool.
-        - Set up a Jenkins CI/CD workflow for a NodeJS and AngularJS project.
-        - Automatically published GitHub releases with compiled executable files by Git tag.
+        - Built a Jenkins CI/CD pipeline for a Node.js/AngularJS project, automating builds and publishing compiled releases to GitHub on git tag
 
   projects:
     - name: "LinuxOdyssey.xyz"
       url: "https://linuxodyssey.xyz"
       role: "Team Leader / Fullstack Developer / DevOps Engineer"
       period: "Jul. 2023 - Present"
-      tech: "TypeScript / VueJS / Docker / MongoDB / WebSocket / TailwindCSS"
-      description: "An interactive terminal teaching website tailored for beginners in programming and Linux, introducing a gamified learning experience to turn Linux command learning into an engaging activity."
+      tech: "TypeScript / VueJS / Go / Docker / MongoDB / WebSocket / TailwindCSS"
+      description: Architected a server-side container orchestration system where each player receives an isolated Docker container with a real shell, delivering an install-free, real-terminal experience without browser-based simulation
       achievements:
-        - "Provides a Docker-based development environment for users to practice Linux commands without installing Linux. Uses WebSocket to implement a real-time terminal on the website."
-        - "Managed DevOps workflows with GitHub Actions for continuous integration and deployment, maintaining high code quality and facilitating agile development practices."
-        - "Tested by 180 junior high students who had no experience in programming or Linux. 60% of them were able to use the terminal to complete the tasks without any help."
+        - Built a Go microservice running inside each container to pipe WebSocket connections directly to the shell, proxied via Traefik to bypass Node.js and scale to 30+ concurrent users
+        - Implemented a Zsh hook and a Go CLI program capture pipeline to stream command and file-change events from containers to the backend for real-time quest validation
+        - Modelled quest logic as a YAML-defined stage dependency graph (via Zod), enabling declarative authoring of multi-stage challenges with per-command error handling
+        - "Designed a fog-of-war file system visualiser in the frontend: files are revealed progressively as users run commands (ls, touch, mv, etc.), with one-depth lookahead shown as unknown nodes, mirroring exploration mechanics from game design"
+        - Deployed to 1,200+ registered users; validated in a one-time event with 180 junior high students, 60% of whom completed terminal tasks without assistance
         
     - name: "Synchan"
       url: "/en/projects/synchan"
       period: "2024 - 2025"
-      tech: "TypeScript / Electron / React / tRPC / WebSocket / Redux"
+      tech: "TypeScript / Electron / React / WebSocket / Python / RxPy / Vosk"
       description: Built a client-server video synchronisation system in TypeScript/React/Electron, deployed across heterogeneous devices (Raspberry Pi, Mac, Android) in live art exhibitions
       achievements:
         - Designed a round-trip latency measurement protocol with moving-window median filtering, achieving sub-5ms synchronisation across multiple concurrent clients
         - Replaced seek-based correction with micro speed adjustment (0.95×–1.05×), solving browser seek latency (>0.5s) on Raspberry Pi without disrupting playback continuity
         - Packaged server and client as an Electron application to bypass browser autoplay restrictions and enable unattended startup, reducing exhibition setup to a single power-on
+        - Extended the system with a speech-recognition-driven automation layer (Python/RxPy/Vosk) for real-time keyword detection and reactive light and video control, deployed on a Raspberry Pi. [Details](/en/projects/actionwire)
+
 
 
   extracurricular:
@@ -103,8 +107,8 @@ resume:
       content: |
         - Restructured a 20-member team from siloed departments into a matrix of departments and cross-functional project teams, ensuring ecology and design perspectives are represented in every technical decision
         - Introduced an alternating meeting cadence (project-week / department-week) to balance cross-disciplinary collaboration with specialisation-focused knowledge sharing
-        -  Standardised project management across all departments using Notion for task tracking, meeting minutes, and documentation
         -  Leading full-stack development of a wildlife observation visualisation platform for Nillumbik Shire, built on Go/Gin/PostgreSQL and React/TypeScript/Leaflet (in progress)
+    #  -  Standardised project management across all departments using Notion for task tracking, meeting minutes, and documentation
     # - title: "Liker.Social"
     #   url: "https://liker.social"
     #   role: "Founder & Executive Director"
@@ -124,8 +128,8 @@ resume:
       doi: "10.1109/iFUZZY53132.2021.9605083"
 
   skills:
-    languages: "TypeScript, JavaScript, Go, Python"
-    frameworks: "Vue, React, Nuxt, Django, TensorFlow"
+    languages: "TypeScript/JavaScript, Go, Python"
+    frameworks: "React, Vue, Nuxt, ReactiveX"
     databases: "PostgreSQL, MySQL, MongoDB"
     devops: "GitHub Actions, Linux, Docker, Jenkins, Proxmox"
 ---
