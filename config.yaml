@@ -86,22 +86,18 @@ languages:
           name: About
           url: /about/
           weight: 1
-        - identifier: post
-          name: Posts
-          url: /post/
-          weight: 2
-        - identifier: now
-          name: Now
-          url: /now/
-          weight: 3
-        - identifier: archive
-          name: Archives
-          url: /archives/
-          weight: 5
         - identifier: projects
           name: Projects
           url: /projects/
-          weight: 10
+          weight: 2
+        - identifier: post
+          name: Posts
+          url: /post/
+          weight: 3
+        - identifier: now
+          name: Now
+          url: /now/
+          weight: 4
         - identifier: resume
           name: Resume
           url: /resume/
