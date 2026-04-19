@@ -42,7 +42,7 @@
     </style>
   </head>
 
-  <body class="mx-auto w-full sm:w-[1400px] flex flex-col items-stretch px-4 sm:px-0 text-sm sm:text-base">
+  <body class="mx-auto w-full md:w-full md:px-10 flex flex-col items-stretch px-4 text-sm sm:text-base">
     <header class="mt-4">
       <h1 class="text-2xl sm:text-3xl font-bold text-center">{{ .Params.resume.name }}</h1>
       <div class="mt-4 flex flex-col sm:flex-row flex-wrap w-full justify-center items-center gap-2 sm:gap-3">
@@ -66,7 +66,9 @@
     </header>
     <main>
       {{ with .Params.summary }}
-      <p class="mx-10 mt-2">{{ . | markdownify }}</p>
+      <section class="mx-10 mt-2">
+        <p>{{ . | markdownify }}</p>
+      </section>
       {{ end }}
       <section class="mt-4">
         <h1 class="text-xl sm:text-2xl font-bold text-center">{{ i18n "education" }}</h1>
@@ -78,6 +80,30 @@
           , {{ .period }}
         </p>
         {{ end }}
+      </section>
+
+      <hr class="mt-4" />
+
+      <section class="mt-4 md:max-w-4xl md:mx-auto">
+        <h1 class="text-xl sm:text-2xl font-bold text-center">{{ i18n "skills" }}</h1>
+        <div class="mt-2 grid grid-cols-1 sm:grid-cols-2 gap-2">
+          <div class="flex flex-col md:items-center">
+            <p class="font-bold">{{ i18n "languages" }}</p>
+            <p class="text-meta text-sm break-words">{{ .Params.resume.skills.languages }}</p>
+          </div>
+          <div class="flex flex-col md:items-center">
+            <p class="font-bold">{{ i18n "frameworks" }}</p>
+            <p class="text-meta text-sm break-words">{{ .Params.resume.skills.frameworks }}</p>
+          </div>
+          <div class="flex flex-col md:items-center">
+            <p class="font-bold">{{ i18n "databases" }}</p>
+            <p class="text-meta text-sm break-words">{{ .Params.resume.skills.databases }}</p>
+          </div>
+          <div class="flex flex-col md:items-center">
+            <p class="font-bold">{{ i18n "devops" }}</p>
+            <p class="text-meta text-sm break-words">{{ .Params.resume.skills.devops }}</p>
+          </div>
+        </div>
       </section>
       <hr class="mt-4" />
 
@@ -102,8 +128,8 @@
 
 
       <section class="mt-4">
-        <h1 class="text-xl sm:text-2xl font-bold text-center">{{ i18n "work_experiences" }}</h1>
-        {{ range .Params.resume.work_experiences }}
+        <h1 class="text-xl sm:text-2xl font-bold text-center">{{ i18n "work_experience" }}</h1>
+        {{ range .Params.resume.work_experience }}
         <div class="mt-2 mb-4">
           <h2 class="text-base sm:text-xl font-semibold">
             {{ .position }}
@@ -186,29 +212,6 @@
         {{ end }}
       </section>
 
-      <hr class="mt-4" />
-
-      <section class="mt-4">
-        <h1 class="text-xl sm:text-2xl font-bold text-center">{{ i18n "skills" }}</h1>
-        <div class="mt-2 grid grid-cols-1 sm:grid-cols-2 gap-2">
-          <div class="flex flex-col">
-            <p class="font-bold">{{ i18n "languages" }}</p>
-            <p class="text-meta text-sm break-words">{{ .Params.resume.skills.languages }}</p>
-          </div>
-          <div class="flex flex-col">
-            <p class="font-bold">{{ i18n "frameworks" }}</p>
-            <p class="text-meta text-sm break-words">{{ .Params.resume.skills.frameworks }}</p>
-          </div>
-          <div class="flex flex-col">
-            <p class="font-bold">{{ i18n "databases" }}</p>
-            <p class="text-meta text-sm break-words">{{ .Params.resume.skills.databases }}</p>
-          </div>
-          <div class="flex flex-col">
-            <p class="font-bold">{{ i18n "devops" }}</p>
-            <p class="text-meta text-sm break-words">{{ .Params.resume.skills.devops }}</p>
-          </div>
-        </div>
-      </section>
     </main>
   </body>
 </html>

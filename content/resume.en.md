@@ -3,7 +3,7 @@ title: "Resume"
 layout: "resume"
 aliases:
   - /en/cv
-summary: Software engineer with full-stack experience and a focus on backend architecture, with production work across server-side container orchestration, latency-sensitive synchronisation protocols, and blockchain data pipelines.
+summary: "Penultimate Computer Science student majoring in Algorithm and Software at Monash University. Fluent in **TypeScript / JavaScript**, **Go**, and **Python**. Focus on **full-stack web application development** and Unix/Linux environments. Worked at IBM and a blockchain startup. Developed systems involving container orchestration, latency-sensitive synchronisation, and blockchain indexing optimisation."
 resume:
   name: "Justin Hung-Shin Lin"
   email: "justin.linhs@pm.me"
@@ -11,6 +11,12 @@ resume:
   website: "https://wancat.cc/en"
   linkedin: "https://www.linkedin.com/in/justin-lin-25829a2b5/"
 
+  skills:
+    languages: "TypeScript/JavaScript, Go, Python"
+    frameworks: "React, Vue, Nuxt, Express, Gin, ReactiveX"
+    databases: "PostgreSQL, MySQL, MongoDB"
+    devops: "Linux, Docker, GitHub Actions, GCP, Jenkins, Proxmox, RouterOS"
+  
   education:
     - school: "Monash University"
       department: "Bachelor of Computer Science"
@@ -37,7 +43,7 @@ resume:
   #     content: |
   #       **Honorable mention** with the project EyeDrone
 
-  work_experiences:
+  work_experience:
     - company: "2577 Full Lucky"
       company_url: "https://2577.com.tw"
       position: "Backend Developer"
@@ -75,7 +81,7 @@ resume:
 
   projects:
     - name: "LinuxOdyssey.xyz"
-      url: "https://linuxodyssey.xyz"
+      url: "/en/projects/linuxodyssey"
       role: "Team Leader / Fullstack Developer / DevOps Engineer"
       period: "Jul. 2023 - Present"
       tech: "TypeScript / VueJS / Go / Docker / MongoDB / WebSocket / TailwindCSS"
@@ -128,9 +134,4 @@ resume:
       pages: "1-5"
       doi: "10.1109/iFUZZY53132.2021.9605083"
 
-  skills:
-    languages: "TypeScript/JavaScript, Go, Python"
-    frameworks: "React, Vue, Nuxt, ReactiveX"
-    databases: "PostgreSQL, MySQL, MongoDB"
-    devops: "GitHub Actions, Linux, Docker, Jenkins, Proxmox"
 ---

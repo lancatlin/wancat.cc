@@ -35,7 +35,7 @@ resume:
       content: |
         **佳作** 在競賽中與專案 EyeDrone
 
-  work_experiences:
+  work_experience:
     - company: "2577 Full Lucky"
       company_url: "https://2577.com.tw"
       position: "後端開發工程師"
