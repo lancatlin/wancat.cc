@@ -3,7 +3,7 @@ title: "Resume"
 layout: "resume"
 aliases:
   - /en/cv
-summary: "Penultimate Computer Science student majoring in Algorithm and Software at Monash University. Fluent in **TypeScript / JavaScript**, **Go**, and **Python**. Focus on **full-stack web application development** and Unix/Linux environments. Worked at IBM and a blockchain startup. Developed systems involving container orchestration, latency-sensitive synchronisation, and blockchain indexing optimisation."
+summary: Penultimate-year Computer Science student at Monash University, experienced in Go, TypeScript, and Python, with production work in web application development and Unix/Linux environments across server-side container orchestration, latency-sensitive synchronisation protocols, and blockchain data pipelines.
 resume:
   name: "Justin Hung-Shin Lin"
   email: "justin.linhs@pm.me"
@@ -19,7 +19,7 @@ resume:
   
   education:
     - school: "Monash University"
-      department: "Bachelor of Computer Science"
+      department: "Bachelor of Computer Science (Algorithms and Software)"
       department_url: "https://www.monash.edu/study/courses/find-a-course/computer-science-c2001"
       school_url: "https://monash.edu"
       period: "2025 - 2027 (expected)"
@@ -44,6 +44,22 @@ resume:
   #       **Honorable mention** with the project EyeDrone
 
   work_experience:
+    - company: "LIN, Pei-Yao Studio"
+      company_url: "https://peiyao.run"
+      position: "Fullstack Developer"
+      type: "Freelance"
+      location: "Taipei (Remote)"
+      period: "Sep. 2025 - Oct. 2025"
+      url: "https://wancat.cc/en/projects/synchan"
+      tech: "TypeScript / Electron / React / WebSocket / Python / RxPy / Vosk"
+      content: |
+        - Built a client-server video synchronisation system [Synchan](https://wancat.cc/en/projects/synchan) in TypeScript/React/Electron, deployed across heterogeneous devices (Raspberry Pi, Mac, Android) in live art exhibitions
+        - Designed a round-trip latency measurement protocol with moving-window median filtering, **achieving sub-5ms synchronisation** across multiple concurrent clients
+        - Replaced seek-based correction with micro speed adjustment (0.95×–1.05×), solving browser seek latency (>0.5s) on Raspberry Pi without disrupting playback continuity
+        - Packaged server and client as an Electron application to bypass browser autoplay restrictions and enable unattended startup, reducing exhibition setup to a single power-on
+        - Extended the system with a speech-recognition-driven automation layer (Python/RxPy/Vosk) for real-time keyword detection and reactive light and video control, deployed on a Raspberry Pi. [Details](https://wancat.cc/en/projects/actionwire)
+
+      
     - company: "2577 Full Lucky"
       company_url: "https://2577.com.tw"
       position: "Backend Developer"
@@ -62,7 +78,7 @@ resume:
       location: "Global (Remote)"
       type: "Full-time"
       period: "Mar. 2022 - Aug. 2022"
-      tech: "Go, PostgreSQL, VueJS, NuxtJS, Discord Bot"
+      tech: "Go, Gin, PostgreSQL, VueJS, NuxtJS, Discord Bot"
       content: |
         - Designed and optimised a blockchain data indexer ingesting on-chain records from a Cosmos SDK chain into PostgreSQL, powering the company's primary products (liker.land and Writing NFT)
         - Normalised transaction-based NFT records into relational tables and introduced targeted indices, reducing NFT search latency **from ~1 minute to 2 seconds**
@@ -81,11 +97,11 @@ resume:
 
   projects:
     - name: "LinuxOdyssey.xyz"
-      url: "/en/projects/linuxodyssey"
+      url: "https://wancat.cc/en/projects/linuxodyssey"
       role: "Team Leader / Fullstack Developer / DevOps Engineer"
       period: "Jul. 2023 - Present"
-      tech: "TypeScript / VueJS / Go / Docker / MongoDB / WebSocket / TailwindCSS"
-      description: Architected a server-side container orchestration system where each player receives an isolated Docker container with a real shell, delivering an install-free, real-terminal experience without browser-based simulation
+      tech: "TypeScript / Go / Docker / WebSocket / VueJS / Traefik / TailwindCSS / MongoDB"
+      description: Architected a server-side container orchestration system where each player receives an isolated Docker container with a real shell, delivering an install-free, real-terminal experience
       achievements:
         - Built a Go microservice running inside each container to pipe WebSocket connections directly to the shell, proxied via Traefik to bypass Node.js and scale to 30+ concurrent users
         - Implemented a Zsh hook and a Go CLI program capture pipeline to stream command and file-change events from containers to the backend for real-time quest validation
@@ -93,17 +109,6 @@ resume:
         - "Designed a fog-of-war file system visualiser in the frontend: files are revealed progressively as users run commands (ls, touch, mv, etc.), with one-depth lookahead shown as unknown nodes, mirroring exploration mechanics from game design"
         - Deployed to 1,200+ registered users; validated in a one-time event with 180 junior high students, **60% of whom completed terminal tasks without assistance**
         
-    - name: "Synchan"
-      url: "/en/projects/synchan"
-      period: "2024 - 2025"
-      tech: "TypeScript / Electron / React / WebSocket / Python / RxPy / Vosk"
-      description: Built a client-server video synchronisation system in TypeScript/React/Electron, deployed across heterogeneous devices (Raspberry Pi, Mac, Android) in live art exhibitions
-      achievements:
-        - Designed a round-trip latency measurement protocol with moving-window median filtering, **achieving sub-5ms synchronisation** across multiple concurrent clients
-        - Replaced seek-based correction with micro speed adjustment (0.95×–1.05×), solving browser seek latency (>0.5s) on Raspberry Pi without disrupting playback continuity
-        - Packaged server and client as an Electron application to bypass browser autoplay restrictions and enable unattended startup, reducing exhibition setup to a single power-on
-        - Extended the system with a speech-recognition-driven automation layer (Python/RxPy/Vosk) for real-time keyword detection and reactive light and video control, deployed on a Raspberry Pi. [Details](/en/projects/actionwire)
-
 
 
   extracurricular:
