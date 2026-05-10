@@ -54,6 +54,10 @@ languages:
           name: 小工具
           url: /toolbox
           weight: 30
+        - identifier: blogroll
+          name: 部落卷
+          url: /blogroll/
+          weight: 31
         - identifier: resume
           name: 履歷
           url: /resume/
