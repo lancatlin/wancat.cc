@@ -50,6 +50,10 @@ languages:
           name: 部落卷
           url: /blogroll/
           weight: 31
+        - identifier: subscribe
+          name: 訂閱
+          url: /subscribe/
+          weight: 32
         - identifier: resume
           name: 履歷
           url: /resume/

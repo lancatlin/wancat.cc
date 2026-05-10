@@ -25,8 +25,8 @@ RSS (Really Simple Syndication, 真的很簡單的資訊聚合) 是一個早在 
 
 ### Android
 
-我自己基本上只在手機上使用，我用了非常多年的閱讀器是 [Feeder](https://github.com/spacecowboy/Feeder)，它是一個自由開源的 Android RSS 閱讀器。
-單機設計，不需要註冊，使用界面直覺乾淨，可以透過 tag 來將你的訂閱分類。
+我自己基本上只在手機上使用，我用了非常多年的閱讀器是 [Feeder](https://github.com/spacecowboy/Feeder)。
+它是一個自由開源的 Android RSS 閱讀器，單機設計，不需要註冊，使用界面直覺乾淨，可以透過 tag 來將你的訂閱分類。
 而且它也有滿不錯的自動尋找 RSS 連結功能，只要丟入網站的首頁連結，如果這個網站有 RSS，滿大機率它能夠自動找到。
 如果有多台 Android 裝置，也可以使用助記詞來同步訂閱內容（端到端加密）。
 
@@ -40,6 +40,8 @@ Feeder 可以在 [F-Droid](https://f-droid.org/packages/com.nononsenseapps.feede
 * [Inoreader](https://www.inoreader.com/)
 
 註冊一個免費帳號就可以用了！
+
+大部分的 RSS 閱讀器都支援匯出與匯入訂閱，所以可以多方嘗試，找到你最喜歡的閱讀體驗，不必怕困在單一程式裡。
 
 ## 你需要開始用 RSS
 
