@@ -27,9 +27,9 @@ summary = "這個頁面收集一些我喜歡讀的網站，排名不分順序"
 | [Bosh 的技術探索筆記](https://notes.boshkuo.com/) | 前端工程師 Bosh 的技術部落格，內容非常詳細 | [使用 shadcn/ui 前該補的 TailwindCSS 基礎知識(一) - 從 MUI 到 TailwindCSS 設計哲學的轉變](https://notes.boshkuo.com/blog/tailwindcss-knowledge-before-shadcn-ui-1)
 | [4think](https://4think.blog) | 專注於思考與思維方法的部落格。在國中時讀了他的[深度學習的技術](https://4think.blog/roxas-yong-books/)，影響我一生的學習觀念 | [屬於人類的深度學習](https://4think.blog/deeper-learning-chapter-6/) |
 | [Tofus' Notes](https://tofus.substack.com/) | Tofus 王豆腐，設計師 / 軟體開發者，[g0v](https://g0v.tw) 長期參與者，總是能對科技與社會發展提出尖銳的觀察 | [所以，工程師會被取代嗎？](https://tofus.substack.com/p/226) |
+| [豆泥](https://mashbean.net) |  | [數位時代的意識形態光譜](https://mashbean.net/blog/2024/0930-4mo3gk/) |
 
 <!--| [Midori.Land](https://midori.land) |  | [槍撿到了猴子](https://midori.land/the-rifle-wields-the-monkey/)-->
-<!--| [豆泥](https://matters.town/@mashbean) | | [數位時代的意識形態光譜](https://matters.town/a/yq81ykvpnm8g) |-->
 
 
 
@@ -38,6 +38,7 @@ summary = "這個頁面收集一些我喜歡讀的網站，排名不分順序"
 | 網站名稱 | 簡介 | 選一篇文章 |
 | -- | -- | -- |
 | [Caleb Jay](https://blog.calebjay.com) | 在台灣生活的美國軟體工程師，軟體開發合作社 [508.dev](https://508.dev) 共同創辦人 | [In Defense of Pen and Paper](https://blog.calebjay.com/posts/in-defense-of-pen-and-paper/) 用紙和筆是一件很酷的事！ |
+
 
 
 ## 你也在寫部落格嗎？

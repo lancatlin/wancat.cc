@@ -34,26 +34,18 @@ languages:
           name: 服務
           url: /services/
           weight: 2
-        - identifier: post
-          name: 最新文章
-          url: /post/
-          weight: 3
-        - identifier: archive
-          name: 文章列表
-          url: /archives/
-          weight: 5
         - identifier: projects
           name: 專案
           url: /projects/
           weight: 10
+        - identifier: archive
+          name: 文章列表
+          url: /archives/
+          weight: 11
         - identifier: now
           name: 近況
           url: /now/
           weight: 20
-        - identifier: toolbox
-          name: 小工具
-          url: /toolbox
-          weight: 30
         - identifier: blogroll
           name: 部落卷
           url: /blogroll/
@@ -170,7 +162,7 @@ params:
     - name: email
       url: "mailto:wancat@wancat.cc"
     - name: rss
-      url: "./index.xml"
+      url: "./subscribe"
     - name: dev
       url: https://dev.to/wancat
     - name: mastodon
