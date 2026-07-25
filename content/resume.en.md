@@ -38,12 +38,20 @@ resume:
       url: "https://sch001.g0v.tw/dash/brd/sch001-2023/list"
       content: |
         **Top prize** in the competition with the project [Linux Odyssey](https://linuxodyssey.xyz)
-  #   - title: "Creative Competition in Mechatronics, Artificial Intelligence & Electric Vehicle for Higher Education Institutes 2021"
-  #     url: "https://www.chengde.org.tw/"
-  #     content: |
-  #       **Honorable mention** with the project EyeDrone
 
   work_experience:
+    - company: "Monash University"
+      company_url: "https://monash.edu"
+      position: "Research Assistant"
+      type: "Part-time"
+      location: "Melbourne, Australia"
+      period: "Jul. 2026 (4 weeks)"
+      tech: "Python / Tobii Pro / RxPy / Pygame"
+      content: |
+        - Developed a multimodal HCI experimentation platform integrating Tobii Pro eye-tracking with concurrent mouse capture to unify visual search and Fitts' law target-acquisition test
+        - Engineered a real-time event-processing pipeline using RxPy (Functional Reactive Programming) to compose high-frequency gaze streams and mouse trajectories into unified reactive signals
+        - Implemented a custom Finite State Automaton to govern the rigorous experiment lifecycle, enforcing valid state transitions in the core control logic
+        - Built a responsive, cross-platform simulation environment in Pygame that renders dynamic 2D targets and visual feedback
     - company: "LIN, Pei-Yao Studio"
       company_url: "https://peiyao.run"
       position: "Fullstack Developer"
