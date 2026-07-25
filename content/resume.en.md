@@ -45,7 +45,7 @@ resume:
       position: "Research Assistant"
       type: "Part-time"
       location: "Melbourne, Australia"
-      period: "Jul. 2026 (4 weeks)"
+      period: "Jun. 2026 - Jul. 2026"
       tech: "Python / Tobii Pro / RxPy / Pygame"
       content: |
         - Developed a multimodal HCI experimentation platform integrating Tobii Pro eye-tracking with concurrent mouse capture to unify visual search and Fitts' law target-acquisition test
