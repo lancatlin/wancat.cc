@@ -88,7 +88,7 @@ resume:
       period: "Mar. 2022 - Aug. 2022"
       tech: "Go, Gin, PostgreSQL, VueJS, NuxtJS, Discord Bot"
       content: |
-        - Designed and optimised a blockchain data indexer ingesting on-chain records from a Cosmos SDK chain into PostgreSQL, powering the company's primary products (liker.land and Writing NFT)
+        - Optimised a blockchain data indexer ingesting on-chain records from a Cosmos SDK chain into PostgreSQL, powering the company's primary products (liker.land and Writing NFT)
         - Normalised transaction-based NFT records into relational tables and introduced targeted indices, reducing NFT search latency **from ~1 minute to 2 seconds**
         - Exposed indexed data via a SQL-based REST API built on Go/Gin/PostgreSQL
         - Independently built three companion tools: an NFT record browser (Nuxt.js/Web3), a Discord bot for LIKE donations, and an NFT statistics dashboard (Vue.js/Web3)
