@@ -10,6 +10,7 @@
           {
             "id": "9b5b71d6dc941930",
             "type": "tabs",
+            "dimension": 75.1716247139588,
             "children": [
               {
                 "id": "21c91d35aa5b9887",
@@ -17,7 +18,7 @@
                 "state": {
                   "type": "markdown",
                   "state": {
-                    "file": "content/post/fictionpassion/index.md",
+                    "file": "content/post/monash/index.md",
                     "mode": "source",
                     "source": false
                   },
@@ -26,22 +27,26 @@
                 }
               },
               {
-                "id": "6738b065e1d84ef1",
+                "id": "8da1ec6ef89d90f6",
                 "type": "leaf",
                 "state": {
-                  "type": "release-notes",
+                  "type": "split-diff-view",
                   "state": {
-                    "currentVersion": "1.12.4"
+                    "aFile": "content/post/biom/index.md",
+                    "bFile": "content/post/biom/index.md",
+                    "aRef": ""
                   },
-                  "icon": "lucide-book-up",
-                  "title": "Release Notes 1.12.4"
+                  "icon": "diff",
+                  "title": "Diff: index  (Working Tree)"
                 }
               }
-            ]
+            ],
+            "currentTab": 1
           },
           {
             "id": "b3910724d9197531",
             "type": "tabs",
+            "dimension": 24.82837528604119,
             "children": [
               {
                 "id": "85d332d5b837eeed",
@@ -80,23 +85,10 @@
                   },
                   "pinned": true,
                   "icon": "terminal",
-                  "title": "Terminal: sh"
-                }
-              },
-              {
-                "id": "afc4161d2678e17a",
-                "type": "leaf",
-                "state": {
-                  "type": "release-notes",
-                  "state": {
-                    "currentVersion": "1.12.7"
-                  },
-                  "icon": "lucide-book-up",
-                  "title": "Release Notes 1.12.7"
+                  "title": "Terminal: wancat@wancat-fedora:~/src/wancat.cc"
                 }
               }
-            ],
-            "currentTab": 1
+            ]
           }
         ],
         "direction": "horizontal"
@@ -119,7 +111,9 @@
               "type": "file-explorer",
               "state": {
                 "sortOrder": "alphabetical",
-                "autoReveal": false
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
               },
               "icon": "lucide-folder-closed",
               "title": "Files"
@@ -259,35 +253,38 @@
       "terminal:Open terminal": false
     }
   },
-  "active": "afc4161d2678e17a",
+  "active": "8da1ec6ef89d90f6",
   "lastOpenFiles": [
+    "content/post/2026-review/index.md",
+    "public/post/2026-review/index.html",
+    "public/post/2026-review",
+    "public/projects/divisignal/divisignal_hu_4c142886b75a7b1d.png",
+    "resources/_gen/images/projects/divisignal/divisignal_hu_4c142886b75a7b1d.png",
+    "public/projects/divisignal/divisignal_hu_984c2638919e9c11.png",
+    "resources/_gen/images/projects/divisignal/divisignal_hu_984c2638919e9c11.png",
+    "public/projects/divisignal/divisignal_hu_9801eb4f6d833389.png",
+    "resources/_gen/images/projects/divisignal/divisignal_hu_9801eb4f6d833389.png",
+    "public/projects/divisignal/divisignal_hu_60a82b21b3a52bf0.png",
+    "resources/_gen/images/projects/divisignal/divisignal_hu_60a82b21b3a52bf0.png",
+    "public/projects/divisignal/divisignal_hu_5326729c441fe6d1.png",
+    "resources/_gen/images/projects/divisignal/divisignal_hu_5326729c441fe6d1.png",
+    "public/assets/css/stylesheet.8eb499e74a423ea66a1964b40544ba41e84a1f4a6e48dd76f3c5c7b9c8b5bf9c.css",
+    "content/post/2026-review",
+    "content/post/biom/index.md",
+    "content/post/monash/index.md",
+    "content/post/biom",
+    "public/post/monash/index.html",
+    "public/post/monash",
+    "public/assets/css/stylesheet.dc8066e7e7fbdf3c894bb79409a746f0184ee4a77ee071c9eb184213d51ca09c.css",
+    "content/post/monash",
     "content/post/fictionpassion/index.md",
     "public/tags/firewheel/index.xml",
-    "public/tags/melbourne/index.xml",
-    "public/tags/docker/index.xml",
-    "public/tags/historytimeline/index.xml",
-    "public/tags/attck/index.xml",
-    "public/tags/2018科展回顧/index.xml",
-    "public/categories/blog/index.xml",
-    "public/categories/australia/index.xml",
-    "public/tags/音樂/page/1/index.html",
-    "public/tags/音樂/page/1",
     "post/learning-age.md",
     "content/post/fictionpassion/().md",
     "content/post/learning-age/index.md",
     "content/post/bullet-journal/index.en.md",
     "en/post/local-first.md",
     "content/post/routeros-vlan/index.md",
-    "content/post/routeros-vlan/bridge-ports.png",
-    "content/post/routeros-vlan/bridge-vlan.png",
-    "public/post/routeros-vlan/Pasted image 20260114224001.png",
-    "public/post/routeros-vlan/ethernet-backhaul.png",
-    "content/post/routeros-vlan/ethernet-backhaul.png",
-    "public/post/routeros-vlan/Pasted image 20260114212910.png",
-    "public/post/routeros-vlan/dhcp-leases.png",
-    "content/post/routeros-vlan/dhcp-leases.png",
-    "public/post/routeros-vlan/Pasted image 20260114212810.png",
-    "public/post/routeros-vlan/vlan-10.png",
     "content/now.md",
     "content/books.md",
     "books.md",
