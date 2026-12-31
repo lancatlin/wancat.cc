@@ -10,7 +10,7 @@
           {
             "id": "9b5b71d6dc941930",
             "type": "tabs",
-            "dimension": 36.2700228832952,
+            "dimension": 69.56521739130434,
             "children": [
               {
                 "id": "21c91d35aa5b9887",
@@ -32,7 +32,7 @@
                 "state": {
                   "type": "markdown",
                   "state": {
-                    "file": "content/services/homelab/index.md",
+                    "file": "content/post/2026-review/index.md",
                     "mode": "source",
                     "source": false
                   },
@@ -46,7 +46,7 @@
           {
             "id": "b3910724d9197531",
             "type": "tabs",
-            "dimension": 63.7299771167048,
+            "dimension": 30.434782608695656,
             "children": [
               {
                 "id": "85d332d5b837eeed",
@@ -293,13 +293,13 @@
       "terminal:Open terminal": false
     }
   },
-  "active": "85d332d5b837eeed",
+  "active": "8da1ec6ef89d90f6",
   "lastOpenFiles": [
+    "content/services/homelab/index.md",
     "config.yaml~",
     "public/services/thankyou/index.html",
     "public/services/thankyou",
     "public/services",
-    "content/services/homelab/index.md",
     "content/services/development/index.md",
     "content/services/website/index.md",
     "content/services/_index.md",
@@ -322,7 +322,6 @@
     "content/post/monash/index.md",
     "content/post/biom",
     "public/post/monash/index.html",
-    "public/post/monash",
     "content/post/fictionpassion/index.md",
     "post/learning-age.md",
     "content/post/fictionpassion/().md",
